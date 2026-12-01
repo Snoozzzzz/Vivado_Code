@@ -10,8 +10,3 @@ alu
 Counter 
 CPU
 music player
-
-
-Contact
-
-Jouw Naam – @jouw-gebruikersnaam
